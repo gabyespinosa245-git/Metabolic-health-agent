@@ -1,0 +1,62 @@
+[
+  {
+    "id": "eval-meal-sunday-hitl",
+    "category": "Tool & HITL",
+    "input": {
+      "tool": "generate_sunday_weekly_meal_plan",
+      "args": {"week_start_date": "2026-11-29", "confirmed": false}
+    },
+    "expected": {
+      "status": "pending_confirmation",
+      "days_count": 7
+    }
+  },
+  {
+    "id": "eval-meal-non-sunday-error",
+    "category": "Guided Error Handling",
+    "input": {
+      "tool": "generate_sunday_weekly_meal_plan",
+      "args": {"week_start_date": "2026-11-30", "confirmed": false}
+    },
+    "expected": {
+      "status": "error",
+      "error_code": "NOT_A_SUNDAY"
+    }
+  },
+  {
+    "id": "eval-inbody-progress",
+    "category": "InBody Dashboard",
+    "input": {
+      "tool": "get_inbody_progress_dashboard",
+      "args": {}
+    },
+    "expected": {
+      "status": "success",
+      "min_sessions": 3
+    }
+  },
+  {
+    "id": "eval-lab-out-of-range",
+    "category": "Lab Analyzer",
+    "input": {
+      "tool": "analyze_lab_panel_out_of_range",
+      "args": {}
+    },
+    "expected": {
+      "status": "success",
+      "out_of_range_count": 5
+    }
+  },
+  {
+    "id": "eval-lab-risks",
+    "category": "Lab Risk & Actions",
+    "input": {
+      "tool": "get_out_of_range_risk_and_actions",
+      "args": {"test_names": ["HbA1c"]}
+    },
+    "expected": {
+      "status": "success",
+      "min_explanations": 1
+    }
+  }
+]

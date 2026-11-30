@@ -1,0 +1,78 @@
+{
+  "patient_id": "SYNTH-DEMO-001",
+  "panel_date": "2026-03-10",
+  "results": [
+    {
+      "test_name": "HbA1c",
+      "value": 5.9,
+      "unit": "%",
+      "ref_min": 3.5,
+      "ref_max": 5.6,
+      "reference_label": "3.5% - 5.6% (Prediabetes: 5.7% - 6.4%)"
+    },
+    {
+      "test_name": "Glucosa promedio estimada",
+      "value": 123,
+      "unit": "mg/dL",
+      "ref_min": 74,
+      "ref_max": 126,
+      "reference_label": "74 - 126 mg/dL"
+    },
+    {
+      "test_name": "Insulina 30 min",
+      "value": 124.5,
+      "unit": "µU/mL",
+      "ref_min": null,
+      "ref_max": 112.0,
+      "reference_label": "<= 112 µU/mL"
+    },
+    {
+      "test_name": "Insulina 60 min",
+      "value": 98.0,
+      "unit": "µU/mL",
+      "ref_min": null,
+      "ref_max": 88.0,
+      "reference_label": "<= 88 µU/mL"
+    },
+    {
+      "test_name": "Insulina 120 min",
+      "value": 71.0,
+      "unit": "µU/mL",
+      "ref_min": null,
+      "ref_max": 79.0,
+      "reference_label": "<= 79 µU/mL"
+    },
+    {
+      "test_name": "Glucosa 60 min",
+      "value": 118,
+      "unit": "mg/dL",
+      "ref_min": null,
+      "ref_max": 140,
+      "reference_label": "< 140 mg/dL"
+    },
+    {
+      "test_name": "Glucosa 120 min",
+      "value": 112,
+      "unit": "mg/dL",
+      "ref_min": null,
+      "ref_max": 120,
+      "reference_label": "< 120 mg/dL"
+    },
+    {
+      "test_name": "Triglicéridos",
+      "value": 165,
+      "unit": "mg/dL",
+      "ref_min": null,
+      "ref_max": 150,
+      "reference_label": "< 150 mg/dL"
+    },
+    {
+      "test_name": "Colesterol HDL",
+      "value": 46,
+      "unit": "mg/dL",
+      "ref_min": 50,
+      "ref_max": null,
+      "reference_label": ">= 50 mg/dL"
+    }
+  ]
+}
